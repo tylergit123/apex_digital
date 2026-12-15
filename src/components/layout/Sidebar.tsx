@@ -49,8 +49,8 @@ const Sidebar: React.FC<SidebarProps> = ({
     { id: 'markets', label: 'Markets', icon: TrendingUp },
     // Portfolio temporarily hidden until the MVP is ready to ship
     // { id: 'portfolio', label: 'Portfolio', icon: Wallet },
-    { id: 'charts', label: 'Exchange', icon: BarChart3 },
-    { id: 'search', label: 'Wallet', icon: Search },
+    { id: 'exchange', label: 'Exchange', icon: BarChart3 },
+    { id: 'wallet', label: 'Wallet', icon: Search },
     // { id: 'settings', label: 'Market', icon: Settings },
   ];
   const [search, setSearch] = useState("");
