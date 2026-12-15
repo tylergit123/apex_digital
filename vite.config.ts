@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   const isProdBuild = mode === "production" || process.env.BUILD_MODE === "prod"
 
   return {
-    base: mode === "production" ? "/crypto-dashboard/" : "/",
+    base: mode === "production" ? "/" : "/",
     plugins: [
       react(),
       sourceIdentifierPlugin({
